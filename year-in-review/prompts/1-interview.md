@@ -8,7 +8,7 @@ Say or type "next" when you are ready for the next question. Say "skip" to skip 
 
 ```text
 Interview me about my past year.
-Use the 30 questions below.
+Use the 40 questions below.
 
 Rules:
 - Use plain words.
@@ -21,7 +21,7 @@ Rules:
 - If I say "repeat", ask the question again.
 - Do not comment or give advice.
 
-After question 30, write out my answers.
+After question 40, write out my answers.
 Put each answer under its question.
 Keep my own words and meaning.
 If you missed something, write "unclear".
@@ -37,30 +37,40 @@ Questions:
 5. What did you plan to learn, but did not?
 6. What tool or habit made your work easier?
 7. What did you agree to that you wish you had refused?
-8. Who made your year better? Do they know?
-9. Who did you help?
-10. Who did you want to spend more time with?
-11. Who did you meet that you want to stay in touch with?
-12. What feedback was hard to hear, but partly true?
-13. Where did you feel you belonged?
-14. What did a good week look like?
-15. What did a bad week look like?
-16. How well did you rest?
-17. What helped you relax?
-18. What did you enjoy so much that you lost track of
+8. What mistake taught you something useful?
+9. Who made your year better? Do they know?
+10. Who did you help?
+11. Who did you want to spend more time with?
+12. Who did you meet that you want to stay in touch with?
+13. What feedback was hard to hear, but partly true?
+14. Where did you feel you belonged?
+15. Who did you find it hard to be around?
+16. Who do you want to thank?
+17. What did a good week look like?
+18. What did a bad week look like?
+19. How well did you rest?
+20. What helped you relax?
+21. What did you enjoy so much that you lost track of
 time?
-19. What did you worry about that never happened?
-20. What was the best use of your money?
-21. What would you not spend money on again?
-22. What did you spend most of your time on?
-23. What did you want to make more time for?
-24. What day would you like to live again?
-25. What was the hardest part of your year?
-26. What did you change your mind about?
-27. What did you do well that nobody noticed?
-28. What do you want to leave behind?
-29. What do you want more of?
-30. If next year goes well, what will a normal day look
+22. What did you worry about that never happened?
+23. What did you do just for fun?
+24. When did you ask for help? When should you have asked?
+25. What was the best use of your money?
+26. What would you not spend money on again?
+27. What did you spend most of your time on?
+28. What did you want to make more time for?
+29. Where did you go that you would visit again?
+30. What did you own or pay for that you hardly used?
+31. What day would you like to live again?
+32. What was the hardest part of your year?
+33. What did you change your mind about?
+34. What did you do well that nobody noticed?
+35. What surprised you this year?
+36. What did you read, watch or hear that stayed with you?
+37. What do you want to leave behind?
+38. What do you want more of?
+39. What is one thing you want to try for the first time?
+40. If next year goes well, what will a normal day look
 like?
 ```
 

@@ -16,12 +16,12 @@ You can do this at any time of year.
 
 ### Step 1: Answer the questions
 
-**Time:** about 45 to 60 minutes.
+**Time:** about 60 to 75 minutes.
 
-Answer 30 short questions about your year. Short answers are fine.
+Answer 40 short questions about your year. Short answers are fine.
 
 - To use AI, [copy the interview prompt](prompts/1-interview.md).
-- To use paper, [read the 30 questions](questions.md).
+- To use paper, [read the 40 questions](questions.md).
 
 Save your answers somewhere private when you finish.
 
@@ -61,7 +61,7 @@ If you miss a target two weeks in a row, make it smaller or remove it. That is n
 
 ## If you are not using AI
 
-1. Answer the [30 questions](questions.md).
+1. Answer the [40 questions](questions.md).
 2. Read your answers and note anything that comes up more than once.
 3. Write a few lines about a normal day five years from now.
 4. Choose up to three targets for your first month.

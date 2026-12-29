@@ -8,7 +8,7 @@ Free, simple guides to help you look after your own growth. They are made for th
 
 Look back at your year, decide what you want next, and make a small plan.
 
-- **Time:** about 2 hours. You can split it over several days.
+- **Time:** about 2 to 3 hours. You can split it over several days.
 - **Cost:** free. You can use an AI assistant, or pen and paper.
 - **Start here:** [Read the Year in review guide](year-in-review/README.md)
 
